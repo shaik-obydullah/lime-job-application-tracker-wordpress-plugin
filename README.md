@@ -1,18 +1,13 @@
 # Obydullah Job Application Tracker
 
-![WordPress](https://img.shields.io/badge/WordPress-7.0-21759b?logo=wordpress&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-8.0%2B-777bb4?logo=php&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.0.0-84cc16)
-![License](https://img.shields.io/badge/License-GPL--2.0--or--later-blue)
-![MySQL](https://img.shields.io/badge/MySQL-8.0-4479a1?logo=mysql&logoColor=white)
+[![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-job-application-tracker/)
 
-> Track and manage your job applications from the WordPress admin dashboard — status, priority, contacts, notes, salary, and more, in one clean, full-width interface.
+📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-job-application-tracker/
 
-## Download
-
-[![Download on WordPress](https://img.shields.io/badge/Download-WordPress.org-21759b?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-job-application-tracker/)
-
-**Latest stable release:** [https://wordpress.org/plugins/obydullah-job-application-tracker/](https://wordpress.org/plugins/obydullah-job-application-tracker/)
+![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv2-orange)
+![Version](https://img.shields.io/badge/Version-1.0.1-informational)
 
 ## Description
 
@@ -79,6 +74,7 @@ Yes. All AJAX requests are nonce-verified, all inputs are sanitized, and every q
 ## Changelog
 
 ### 1.0.0
+
 - Initial release.
 
 ## Credits
