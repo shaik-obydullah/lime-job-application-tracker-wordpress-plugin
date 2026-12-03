@@ -1,13 +1,13 @@
 # Obydullah Job Application Tracker
 
 [![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-job-application-tracker/)
-
-📌 **Download the latest stable release:** https://wordpress.org/plugins/obydullah-job-application-tracker/
-
 ![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-orange)
-![Version](https://img.shields.io/badge/Version-1.0.1-informational)
+![Version](https://img.shields.io/badge/Version-1.0.0-informational)
+
+- **Version:** 1.0.0
+- **Requires:** WordPress 6.5+, PHP 8.0+
 
 ## Description
 
@@ -46,12 +46,6 @@ A clean two-column form for logging a new application or editing an existing one
 ![View Application](screenshots/View_Application.png)
 
 The modal detail view showing the full record for any application.
-
-## Requirements
-
-- WordPress 7.0 or higher
-- PHP 8.0 or higher
-- MySQL 8.0 (or MariaDB compatible)
 
 ## Installation
 
